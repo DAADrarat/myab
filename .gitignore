@@ -1,0 +1,15 @@
+# eclipse ide files
+.settings/
+.classpath
+.project
+*.launch
+
+# build
+/build/
+/target
+/*.class
+
+# server
+/.metadata/
+/wtpwebapps/
+*.log
